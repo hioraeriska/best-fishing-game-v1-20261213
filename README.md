@@ -1,6 +1,6 @@
 # MOONLINE — The Angler's Almanac
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ffd34d)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200) [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/hioraeriska/best-fishing-game-v1-20261213/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200) [![reward](https://make.fun/badge/best-fishing-game-20261213-1200/hioraeriska/best-fishing-game-v1-20261213/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![Static HTML5](https://img.shields.io/badge/static-HTML5%20canvas-57c8ff)](#how-to-play)
 [![No network](https://img.shields.io/badge/network-none-8fe388)](#systems)
 
@@ -46,4 +46,3 @@ Open `index.html` in any browser.
 ![Gold Pulse cast](screenshots/cast.png)
 ![Reeling in the rain](screenshots/reel.png)
 ![Tackle Bazaar](screenshots/shop.png)
-![Collection Log](screenshots/log.png)
